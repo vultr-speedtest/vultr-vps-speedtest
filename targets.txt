@@ -1,0 +1,36 @@
+# Vultr 各机房公开的测速地址（Vultr Looking Glass 页面上列出的）。每行：地区|机房|测速域名|有没有 1GB 测试文件
+# 下载测试文件：https://测速域名/vultr.com.100MB.bin（1GB 为 vultr.com.1000MB.bin）
+# 这份清单逐个核对过能打开；Vultr 新开或撤掉机房时会更新。
+亚洲|东京|hnd-jp-ping.vultr.com|1GB
+亚洲|大阪|osk-jp-ping.vultr.com|1GB
+亚洲|首尔|sel-kor-ping.vultr.com|1GB
+亚洲|新加坡|sgp-ping.vultr.com|1GB
+亚洲|孟买|bom-in-ping.vultr.com|1GB
+亚洲|班加罗尔|blr-in-ping.vultr.com|1GB
+亚洲|德里|del-in-ping.vultr.com|1GB
+亚洲|特拉维夫|tlv-il-ping.vultr.com|100MB
+大洋洲|悉尼|syd-au-ping.vultr.com|1GB
+大洋洲|墨尔本|mel-au-ping.vultr.com|100MB
+北美|洛杉矶|lax-ca-us-ping.vultr.com|1GB
+北美|硅谷|sjo-ca-us-ping.vultr.com|1GB
+北美|西雅图|wa-us-ping.vultr.com|1GB
+北美|达拉斯|tx-us-ping.vultr.com|1GB
+北美|芝加哥|il-us-ping.vultr.com|1GB
+北美|亚特兰大|ga-us-ping.vultr.com|1GB
+北美|迈阿密|fl-us-ping.vultr.com|1GB
+北美|新泽西|nj-us-ping.vultr.com|1GB
+北美|檀香山|hon-hi-us-ping.vultr.com|1GB
+北美|多伦多|tor-ca-ping.vultr.com|1GB
+北美|墨西哥城|mex-mx-ping.vultr.com|1GB
+欧洲|阿姆斯特丹|ams-nl-ping.vultr.com|1GB
+欧洲|法兰克福|fra-de-ping.vultr.com|1GB
+欧洲|伦敦|lon-gb-ping.vultr.com|1GB
+欧洲|曼彻斯特|man-uk-ping.vultr.com|100MB
+欧洲|巴黎|par-fr-ping.vultr.com|1GB
+欧洲|马德里|mad-es-ping.vultr.com|1GB
+欧洲|米兰|mxp-it-ping.vultr.com|100MB
+欧洲|斯德哥尔摩|sto-se-ping.vultr.com|1GB
+欧洲|华沙|waw-pl-ping.vultr.com|1GB
+南美|圣保罗|sao-br-ping.vultr.com|100MB
+南美|圣地亚哥|scl-cl-ping.vultr.com|100MB
+非洲|约翰内斯堡|jnb-za-ping.vultr.com|100MB
