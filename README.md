@@ -1,6 +1,6 @@
 # Vultr VPS测速脚本和各机房测速地址：一条命令测全部机房延迟
 
-买 Vultr VPS 之前，最该先弄清楚的是：从你自己的网络到各个机房，延迟、丢包和下载速度是多少。这个仓库放了一个测速脚本和 Vultr 全部 33 个机房的测速地址，一条命令把它们挨个 ping 一遍，按延迟排好序，加 `-d` 再测下载速度。测完想开一台，拿不准就选性价比优先的 [普通型 1 核 2 GB，每月 $10](https://www.vultr.com/?ref=8985760)，按小时计费。
+买 Vultr VPS 之前，最该先弄清楚的是：从你自己的网络到各个机房，延迟、丢包和下载速度是多少。这个仓库放了一个测速脚本和 Vultr 全部 33 个机房的测速地址，一条命令把它们挨个 ping 一遍，按延迟排好序，加 `-d` 再测下载速度。测完想开一台，新账号有最高 $300 试用赠金、30 天内有效，可以先[用赠金开一台普通型 1 核 2 GB（每月 $10）](https://www.vultr.com/?ref=9644905-9J)实测，合适再付费，按小时计费。
 
 - 只用系统自带的 `ping` 和 `curl`，不安装任何东西，不改系统设置
 - Linux、macOS 直接跑；Windows 用 WSL，或者按下面的“不用脚本也能测”
@@ -174,7 +174,7 @@ mtr -rwnz -c 20 你家宽带的IP
 **机房按宽带选：联通选东京，电信选硅谷，移动选首尔。** 方案按用途选一款，以后不够再在控制台升级（只能升，不能降）。
 
 > [!TIP]
-> **拿不准就选性价比优先的 1 核 2 GB：每月 $10，2 GB 内存装宝塔、WordPress 够用。** 只想先测线路选价格优先的 1 核 1 GB，测完删掉；几个网站、程序放一台选配置优先的 2 核 4 GB。
+> **拿不准就选性价比优先的 1 核 2 GB：每月 $10，2 GB 内存装宝塔、WordPress 够用。** 只想先测线路选价格优先的 1 核 1 GB，测完删掉；几个网站、程序放一台选配置优先的 2 核 4 GB。用下面的链接注册，新账号有最高 $300 试用赠金、30 天内有效，30 天后没用完的作废。
 
 <!-- 推荐方案三款表：由 businesses/vultr/github/cards.py 生成，改内容改 cards.json -->
 <table>
@@ -187,7 +187,7 @@ mtr -rwnz -c 20 你家宽带的IP
 <tr><td align="center">1 GB 内存 · 25 GB SSD</td><td align="center"><b>2 GB 内存 · 55 GB SSD</b></td><td align="center">4 GB 内存 · 80 GB SSD</td></tr>
 <tr><td align="center">每月 1 TB 流量</td><td align="center"><b>每月 2 TB 流量</b></td><td align="center">每月 3 TB 流量</td></tr>
 <tr><td align="center">测线路、练手，测完就删</td><td align="center"><b>装宝塔、WordPress 够用</b></td><td align="center">几个网站、程序放一台</td></tr>
-<tr><td align="center"><a href="https://www.vultr.com/?ref=8985760">注册开通</a></td><td align="center"><b><a href="https://www.vultr.com/?ref=8985760">👉 注册开通</a></b></td><td align="center"><a href="https://www.vultr.com/?ref=8985760">注册开通</a></td></tr>
+<tr><td align="center"><a href="https://www.vultr.com/?ref=9644905-9J">领 $300 赠金开通</a></td><td align="center"><b><a href="https://www.vultr.com/?ref=9644905-9J">👉 领 $300 赠金开通</a></b></td><td align="center"><a href="https://www.vultr.com/?ref=9644905-9J">领 $300 赠金开通</a></td></tr>
 </tbody>
 </table>
 
